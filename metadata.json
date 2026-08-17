@@ -1,0 +1,6 @@
+{
+  "name": "ManhwaVerse - Webtoon & Manhwa Reader",
+  "description": "Comprehensive online manhwa and webtoon reader with vertical infinite scroll, full catalog, chapter offline downloader, library tracking, and AI manga assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
